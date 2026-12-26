@@ -9,6 +9,8 @@ text-reliance score.
 > lives outside it. The experiments below have been run and their headline results are summarised
 > in [Findings](#findings) — including a negative one about the gate.
 
+**Preprint:** [doi.org/10.20944/preprints202609.1369.v1](https://doi.org/10.20944/preprints202609.1369.v1)
+
 ## Repository layout
 
 ```
@@ -104,6 +106,21 @@ Measured, not claimed. All figures are means over 5–10 seeds.
 - **Which linguistic hypothesis held.** Institutional attribution is markedly rarer in hoax text
   (d = −0.62), while rumour evidentials do not separate the classes at all (d = −0.009).
 
+## Citation
+
+```bibtex
+@misc{furqon2026me,
+  author    = {Furqon, Muhammad Ariful},
+  title     = {ME-Net: A Morpho-Evidential Gated Dual-Stream Network for Indonesian Hoax Detection},
+  publisher = {MDPI AG},
+  year      = {2026},
+  month     = {sept},
+  doi       = {10.20944/preprints202609.1369.v1},
+  url       = {https://doi.org/10.20944/preprints202609.1369.v1},
+  note      = {Preprints}
+}
+```
+
 ## License
 
 Code is released under the [MIT License](LICENSE).
@@ -111,3 +128,9 @@ Code is released under the [MIT License](LICENSE).
 `src/data/lexicon_root.txt` is the root-word list from [PySastrawi](https://github.com/har07/PySastrawi)
 (MIT License, Copyright (c) Hanif Amal Robbani). The datasets are not covered by this license; see their
 original sources.
+
+## Contact
+
+Muhammad Ariful Furqon, [ariful-furqon.github.io](https://ariful-furqon.github.io/)
+
+Related research: [Indonesian NLP: hoax detection and sentiment analysis](https://ariful-furqon.github.io/en/research/nlp/)
